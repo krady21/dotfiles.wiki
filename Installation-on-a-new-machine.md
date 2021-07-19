@@ -1,4 +1,4 @@
-```
+```bash
 cd ~
 git init
 git remote add origin git@github.com:krady21/dotfiles.git
